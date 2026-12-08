@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --fb-blue: #3b5998;
+  --fb-blue-dark: #29447e;
+  --fb-blue-darker: #1a356e;
+  --fb-blue-light: #d8dfea;
+  --fb-blue-pale: #eceff5;
+  --fb-bg: #ffffff;
+  --fb-text: #333333;
+  --fb-muted: #808080;
+  --fb-border: #bdc7d8;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--fb-text);
+  font-family: "Lucida Grande", Tahoma, Verdana, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.38;
+  margin: 0;
+}
+
+@keyframes fbYellowFade {
+  0% {
+    background-color: #fff9d7;
+  }
+  70% {
+    background-color: #fff9d7;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.fb-new-post-highlight {
+  animation: fbYellowFade 2.6s ease-out forwards;
+}
+
+.fb-share-btn {
+  background: linear-gradient(to bottom, #6d84b4 0%, #5b74a8 100%);
+  border: 1px solid #29447e;
+  border-bottom-color: #1a356e;
+  box-shadow: inset 0 1px 0 #8a9cc2, 0 1px 0 rgba(0, 0, 0, 0.1);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.fb-share-btn:hover:not(:disabled) {
+  background: linear-gradient(to bottom, #657cad 0%, #4f6aa3 100%);
+}
+
+.fb-share-btn:active:not(:disabled) {
+  background: #4f6aa3;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.fb-share-btn:disabled {
+  background: #9fb0d1;
+  border-color: #7c90b8;
+  box-shadow: none;
+  color: #eef2f9;
+  cursor: not-allowed;
+}
+
+.fb-gray-btn {
+  background: linear-gradient(to bottom, #f5f6f6 0%, #e1e2e2 100%);
+  border: 1px solid #999999;
+  border-bottom-color: #888888;
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 0 rgba(0, 0, 0, 0.08);
+  color: #333333;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.fb-gray-btn:hover {
+  background: linear-gradient(to bottom, #ffffff 0%, #e9e9e9 100%);
+}
